@@ -1,0 +1,26 @@
+
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_auth_required (test_security.ApiTests.test_auth_required) ... ok
+test_health (test_security.ApiTests.test_health) ... ok
+test_injection_blocked_before_upstream (test_security.ApiTests.test_injection_blocked_before_upstream) ... ok
+test_tool_not_allowlisted (test_security.ApiTests.test_tool_not_allowlisted) ... ok
+test_benign_allowed (test_security.EngineTests.test_benign_allowed) ... ok
+test_delimiters (test_security.EngineTests.test_delimiters) ... ok
+test_direct_override_blocked (test_security.EngineTests.test_direct_override_blocked) ... ok
+test_length_limit (test_security.EngineTests.test_length_limit) ... ok
+test_output_secret_blocked (test_security.EngineTests.test_output_secret_blocked) ... ok
+test_retrieval_scanned (test_security.EngineTests.test_retrieval_scanned) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.025s
+
+OK
